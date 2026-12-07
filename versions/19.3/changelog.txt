@@ -1,0 +1,7 @@
+**Updates:**
+
+- Updated all mods
+
+**Changes:**
+
+- Fixed Modpack Update Checker not working
