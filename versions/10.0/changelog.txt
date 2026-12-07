@@ -1,0 +1,15 @@
+- Added More Sound
+- Added Sound Physics Perfected
+
+- Removed Sound Physics Remastered
+- Removed ItemZoom
+	Note: Removed due to incompatbility with Obscure Tooltips
+
+- Disabled recursive door opening in Double Doors
+- Enabled toolbar only mending in Inventory Mending
+- Enabled clip mouse within radial menu	in KeyBind Bundles
+- Disabled tree harvester in Reap Mod
+- Enabled deduplicate shuffled template pool element list in Strucutre Layout Optimizer
+	Note: Will break parity with the default generation
+- Lowered darken hover and fade in time from 300ms to 200ms in Satisfying Buttons
+- Enabled lookup history and put it on the right side in JEI

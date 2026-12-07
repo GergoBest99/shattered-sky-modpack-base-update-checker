@@ -1,0 +1,8 @@
+Updates:
+	- Updated NeoForge
+	- Updated all mods
+	- Updated Complementary Unbound
+
+Removals:
+	- Removed Chunky
+		Note: It now uses DH's API to set CPU load (for me it is 7 cores), making it impossible to set by hand.

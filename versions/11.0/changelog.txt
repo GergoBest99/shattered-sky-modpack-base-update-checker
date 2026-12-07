@@ -1,0 +1,15 @@
+Updated Mods, NeoForge, Resource Packs and Shaders
+	Note: Iris Shaders is now in the latest beta due to a compatibility issue with the latest Sodium
+
+Added LambDynamicLights
+
+Removed Sodium/Embeddium Options API
+Removed Sodium/Embeddium Dynamic Lights
+Removed Obscure Tooltips
+	Note: Makes it stuck on the red loading screen
+Removed Satisfying Buttons
+	Note: Crashes the game
+
+Changed Camera Overhaul's Camera Sway Intensity from 0.6 to 0 (effectively disabling it)
+Changed all of Camera Overhaul's Camera Smoothing Factors to 0 (effectively disabling all of them)
+Restored Beautified Chat's config (it somehow got reset)

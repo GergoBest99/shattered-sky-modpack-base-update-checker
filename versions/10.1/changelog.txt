@@ -1,0 +1,8 @@
+- Enabled show server play time in World Play Time
+- Enabled order tabs alphabetically in Better Advancements
+- Swithced criteria detail to All in Better Advancements
+- Enabled criteria detail requires shift in Better Advancements
+- Turned down fade and fade out time from 154ms to 150ms in Blur+
+	Note: Yes, previously I was just lazy to open the configs, lol
+- Enabled disable update message in Iris
+- Enabled enable cheat mode for give in JEI

@@ -1,0 +1,6 @@
+- Updated all mods
+
+- Removed Noisium (Archived)
+
+- Turned off hand sway in shaders
+	Note: Some mod already provides it (probably HoldMyItems)

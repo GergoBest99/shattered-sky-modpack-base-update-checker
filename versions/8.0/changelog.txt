@@ -1,0 +1,9 @@
+- Added Blur+
+- Added Nolijium
+- Added Satisfying Buttons
+- Added World Play Time
+- Added Cursors Extended
+
+- Removed Longer Chat History
+
+- Sped up zoom-in and zoom-out speed

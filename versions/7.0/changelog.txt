@@ -1,0 +1,2 @@
+- Added MoreCulling
+- Set the FPS cap to unlimited instead of 190

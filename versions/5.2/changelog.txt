@@ -1,0 +1,1 @@
+Gave a 50px offset on the X axis to hotbar slot cycler

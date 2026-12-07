@@ -1,0 +1,3 @@
+Added Mandala's GUI - Add-Ons resource pack
+Set Memory Settings' ram requirements to actually resemble the modpack base
+Removed Dark Mode Everywhere

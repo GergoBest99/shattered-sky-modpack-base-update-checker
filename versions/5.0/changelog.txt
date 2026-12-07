@@ -1,0 +1,22 @@
+Updated all the mods
+Updated NeoForge
+Added a custom early loading screen background
+Fixed loading screen background aspect ratio
+
+Added Drippy Early Loading Module
+Added Subtle Effects
+Added Obscure Tooltips
+Added Wakes Reforged
+Added Snow! Real Magic!
+Added Elytra Physics
+Added Skin Layers 3D
+Added Inventory HUD+
+Added Chat Impressive Animation
+Added Presence Footsteps (not the official)
+Added Sound Physics Remastered
+Added Sounds
+Added Hold My Items - Reforged
+Added Better Fps - Render Distance
+
+Removed Tooltip Overhaul
+Removed ExtraSounds Next

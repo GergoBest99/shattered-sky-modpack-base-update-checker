@@ -1,0 +1,2 @@
+Turned off texture filtering in shaders (2-3% fps boost)
+Turned on shooting stars in shaders

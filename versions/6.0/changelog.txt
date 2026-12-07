@@ -1,0 +1,14 @@
+Added Stack Refill
+Added Easy Elytra Takeoff
+Added Naturally Charged Creepers
+Added Spiders Produce Webs
+Added Zombie Horse Spawn
+Added Skeleton Horse Spawn
+Added Scaffolding Drops Nearby
+Added Wandering Trader May Leave
+Added Rain Be Gone Ritual
+Added Thorny Bush Protection
+Added Cave Spider Spawn
+Added Improved Sign Editing
+Added No Feather Trample
+Added Inventory Mending

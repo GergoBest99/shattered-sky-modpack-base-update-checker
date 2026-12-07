@@ -1,0 +1,15 @@
+Updated all the mods and resource packs
+
+Added Tooltip Overhaul
+Added Distant Horizons
+
+Removed Better Fps - Render Distance
+Removed Equipment Compare
+
+Increased recommended memory from 3GB to 4GB
+Increased minimum memory from 1.5GB to 2GB
+Increased maximum memory from 4GB to 5GB
+
+
+Additional note:
+	Please paste the following into Profile Options -> Additional Arguments: "-XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch"
