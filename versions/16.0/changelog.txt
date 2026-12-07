@@ -1,12 +1,12 @@
 **Updates:**
 
-	- Updated all mods
+- Updated all mods
 
 **Additions:**
 
-	- Added Smooth Swapping
-		*Note: Sadly it only works in vanilla containers (so not in the inventory), or stuff that doesn't have a custom implementation (so Sophisticated stuff is not supported)*
+- Added Smooth Swapping
+    - *Note: Sadly it only works in vanilla containers (so not in the inventory), or stuff that doesn't have a custom implementation (so Sophisticated stuff is not supported)*
 
 **Changes:**
 
-	- Enabled Levels in Potion HUD options in Inventory HUD+
+- Enabled Levels in Potion HUD options in Inventory HUD+

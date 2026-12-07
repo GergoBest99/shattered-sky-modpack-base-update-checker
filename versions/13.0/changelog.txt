@@ -1,22 +1,22 @@
 **Updates:**
 
-	- Updated all mods
+- Updated all mods
 
 **Additions:**
 
-	- Added ItemZoom
+- Added ItemZoom
 
 **Removals:**
 
-	- Removed Feature Recycler
-		*Note: Incompatible with the world gen mods I'll be using*
+- Removed Feature Recycler
+    - *Note: Incompatible with the world gen mods I'll be using*
 
 **Changes:**
 
-	- Disabled mod name tooltip in JEI
-		*Note: Tooltip Overhaul already supplies it*
+- Disabled mod name tooltip in JEI
+    - *Note: Tooltip Overhaul already supplies it*
 
 
 **Additional note:**
 
-	- The exports from now on no longer include "config/ItemLocks" (specifically the nodes/SP folder in that, but since these were the only files the entire folder got removed from export) and "config/spark/activity.json"
+- The exports from now on no longer include "config/ItemLocks" (specifically the nodes/SP folder in that, but since these were the only files the entire folder got removed from export) and "config/spark/activity.json"

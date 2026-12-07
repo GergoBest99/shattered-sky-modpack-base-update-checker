@@ -1,19 +1,19 @@
 **Additions:**
 
-	- Mandala's Golden Cursor
+- Mandala's Golden Cursor
 
 **Removals:**
 
-	- Overflowing Bars + Mandala's GUI Compat
-		*Note: Mandala's GUI - Add-Ons already supports it*
-	- Future HUD (Advancement Plaques)
-		*Note: Mandala's GUI - Add-Ons already supports it*
+- Overflowing Bars + Mandala's GUI Compat
+    - *Note: Mandala's GUI - Add-Ons already supports it*
+- Future HUD (Advancement Plaques)
+    - *Note: Mandala's GUI - Add-Ons already supports it*
 
 **Changes:**
 
-	- Enabled Recipes GUI Ingredient Summary in JEI
+- Enabled Recipes GUI Ingredient Summary in JEI
 
 
 **Additional note:**
 
-	- Sadly, JEI and Mandala's GUI compatibility is broken (the recipe screen simply stays white)
+- Sadly, JEI and Mandala's GUI compatibility is broken (the recipe screen simply stays white)
