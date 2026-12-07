@@ -5,7 +5,7 @@
 **Removals:**
 
 - Removed bad packets
-    - *Note: Leftover library mod*
+  - *Note: Leftover library mod*
 - Removed Yeetus Experimentus
 
 **Changes:**

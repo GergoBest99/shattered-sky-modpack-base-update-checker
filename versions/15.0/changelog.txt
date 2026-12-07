@@ -1,11 +1,11 @@
 **Additions:**
 
 - Added EMI
-    - *Note: I didn't want to add this previously as it used a ton of extra memory, but I tested it with a big JEI and it only added 25MB of memory usage. Also, this fixes the Mandala's GUI issue that I had with JEI (recipe screen being white and not working with Mandala's GUI).*
+  - *Note: I didn't want to add this previously as it used a ton of extra memory, but I tested it with a big JEI and it only added 25MB of memory usage. Also, this fixes the Mandala's GUI issue that I had with JEI (recipe screen being white and not working with Mandala's GUI).*
 
 **Changes:**
 
 - Enabled dynamicGuiUseOldSimpleGUIVisual in What Are They Up To
-    - *Note: This fixes most screens (for example inventories) not appearing, and EMI flashing sometimes when switching to a new recipe window (via pressing R).*
+  - *Note: This fixes most screens (for example inventories) not appearing, and EMI flashing sometimes when switching to a new recipe window (via pressing R).*
 - Turned off Waterfalls and Fireflies in Subtle Effects
-    - *Note: Fireflies cause all-round lag, while waterfalls cause insane lag while next to one.*
+  - *Note: Fireflies cause all-round lag, while waterfalls cause insane lag while next to one.*

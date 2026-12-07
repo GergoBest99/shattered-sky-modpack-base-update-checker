@@ -9,12 +9,12 @@
 **Removals:**
 
 - Removed Feature Recycler
-    - *Note: Incompatible with the world gen mods I'll be using*
+  - *Note: Incompatible with the world gen mods I'll be using*
 
 **Changes:**
 
 - Disabled mod name tooltip in JEI
-    - *Note: Tooltip Overhaul already supplies it*
+  - *Note: Tooltip Overhaul already supplies it*
 
 
 **Additional note:**

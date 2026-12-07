@@ -5,4 +5,4 @@
 **Changes:**
 
 - Increased Distant Horizons' quality preset from Medium to High with Cave Culling re-enabled (it is enabled on Medium by default)
-    - *Note: FPS decreased from 237 to 216 (in the scene I was testing), but the LODs are absolutely gorgeous now*
+  - *Note: FPS decreased from 237 to 216 (in the scene I was testing), but the LODs are absolutely gorgeous now*
