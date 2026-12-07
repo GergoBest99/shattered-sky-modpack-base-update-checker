@@ -1,14 +1,18 @@
-Updates:
+**Updates:**
+
 	- Updated all mods
 
-Removals:
+**Removals:**
+
 	- Removed bad packets
-		Note: Leftover library mod
+		*Note: Leftover library mod*
 	- Removed Yeetus Experimentus
 
-Changes:
+**Changes:**
+
 	- Turned on suppressExperimentalSettingsWarning in Kiwi
 
 
-Additional note for myself:
+**Additional note for myself:**
+
 	- FTB XMod Compat 21.1.11 fixed a crash when TMRV is present. I had that crash happen, so apparently it should be good. Though, only consider adding TMRV if ram usage becomes very high due to EMI (from my very very limited 			testing it is very low though).

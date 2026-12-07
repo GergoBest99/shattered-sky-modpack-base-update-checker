@@ -1,7 +1,9 @@
-Updates:
+**Updates:**
+
 	- Updated NeoForge
 	- Updated all mods
 	- Updated Complementary Unbound
 
-Additions:
+**Additions:**
+
 	- Added Iris & Oculus Additions
