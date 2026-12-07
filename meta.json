@@ -1,6 +1,5 @@
 {
   "schemaVersion": 1,
-  "requiresMpuc": 14,
   "hotfixesFormat": null,
   "versions": [
     {
@@ -9,107 +8,133 @@
     },
     {
       "id": "2.0",
-      "releasedAt": 1756070160000
+      "releasedAt": 1756070160000,
+      "updateType": "minor"
     },
     {
       "id": "3.0",
-      "releasedAt": 1756109220000
+      "releasedAt": 1756109220000,
+      "updateType": "minor"
     },
     {
       "id": "3.1",
-      "releasedAt": 1756118400000
+      "releasedAt": 1756118400000,
+      "updateType": "minor"
     },
     {
       "id": "3.2",
-      "releasedAt": 1756232700000
+      "releasedAt": 1756232700000,
+      "updateType": "minor"
     },
     {
       "id": "4.0",
-      "releasedAt": 1756367220000
+      "releasedAt": 1756367220000,
+      "updateType": "minor"
     },
     {
       "id": "5.0",
-      "releasedAt": 1765020420000
+      "releasedAt": 1765020420000,
+      "updateType": "minor"
     },
     {
       "id": "5.1",
-      "releasedAt": 1765035300000
+      "releasedAt": 1765035300000,
+      "updateType": "minor"
     },
     {
       "id": "5.2",
-      "releasedAt": 1765047360000
+      "releasedAt": 1765047360000,
+      "updateType": "minor"
     },
     {
       "id": "6.0",
-      "releasedAt": 1765100700000
+      "releasedAt": 1765100700000,
+      "updateType": "minor"
     },
     {
       "id": "6.1",
-      "releasedAt": 1772810580000
+      "releasedAt": 1772810580000,
+      "updateType": "minor"
     },
     {
       "id": "7.0",
-      "releasedAt": 1772830020000
+      "releasedAt": 1772830020000,
+      "updateType": "minor"
     },
     {
       "id": "8.0",
-      "releasedAt": 1772884260000
+      "releasedAt": 1772884260000,
+      "updateType": "minor"
     },
     {
       "id": "9.0",
-      "releasedAt": 1772913780000
+      "releasedAt": 1772913780000,
+      "updateType": "minor"
     },
     {
       "id": "10.0",
-      "releasedAt": 1772965980000
+      "releasedAt": 1772965980000,
+      "updateType": "minor"
     },
     {
       "id": "10.1",
-      "releasedAt": 1772975760000
+      "releasedAt": 1772975760000,
+      "updateType": "minor"
     },
     {
       "id": "11.0",
-      "releasedAt": 1786288980000
+      "releasedAt": 1786288980000,
+      "updateType": "minor"
     },
     {
       "id": "12.0",
-      "releasedAt": 1786659060000
+      "releasedAt": 1786659060000,
+      "updateType": "minor"
     },
     {
       "id": "13.0",
-      "releasedAt": 1786703520000
+      "releasedAt": 1786703520000,
+      "updateType": "minor"
     },
     {
       "id": "14.0",
-      "releasedAt": 1786708920000
+      "releasedAt": 1786708920000,
+      "updateType": "minor"
     },
     {
       "id": "15.0",
-      "releasedAt": 1786716000000
+      "releasedAt": 1786716000000,
+      "updateType": "minor"
     },
     {
       "id": "16.0",
-      "releasedAt": 1786740600000
+      "releasedAt": 1786740600000,
+      "updateType": "minor"
     },
     {
       "id": "17.0",
-      "releasedAt": 1786799520000
+      "releasedAt": 1786799520000,
+      "updateType": "minor"
     },
     {
       "id": "18.0",
-      "releasedAt": 1793269260000
+      "releasedAt": 1793269260000,
+      "updateType": "minor"
     },
     {
       "id": "19.0",
-      "releasedAt": 1796572680000
+      "releasedAt": 1796572680000,
+      "updateType": "minor"
     },
     {
       "id": "19.1",
-      "releasedAt": 1796656020000
+      "releasedAt": 1796656020000,
+      "updateType": "minor"
     },
     {
       "id": "19.2",
-      "releasedAt": 1796670300000
+      "releasedAt": 1796670300000,
+      "updateType": "minor"
     }
   ]
 }
