@@ -1,0 +1,9 @@
+Updates:
+	- Updated all mods
+
+Changes:
+	- Changed the modpack name from "Shattered Sky" to "Shattered Sky Modpack Base" in all places to actually resemble that this is the base of the pack
+		Note: The logo will still stay the same as I don't want to make another one
+	- Made Modpack Update Checker actually work
+	- Updated modpack info in Modpack Update Checker to actually resemble the modpack base
+	- Enabled "bccEnabled" in Modpack Update Checker
