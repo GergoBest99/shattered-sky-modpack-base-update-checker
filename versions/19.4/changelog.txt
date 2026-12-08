@@ -1,0 +1,9 @@
+**Updates:**
+
+- Updated all mods, except two
+  - *Note: Sodium and Reese's Sodium Options weren't updated as the new Sodium version came out and stuff is still incompatible with it as it is brand new*
+
+**Changes:**
+
+- Configured Beautified Chat (again)
+  - *Note: The mod got the 4.0 update and my modifications were lost*
