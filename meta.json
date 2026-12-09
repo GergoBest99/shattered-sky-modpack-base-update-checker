@@ -145,6 +145,11 @@
       "id": "19.4",
       "releasedAt": 1796755920000,
       "updateType": "minor"
+    },
+    {
+      "id": "19.5",
+      "releasedAt": 1796852100000,
+      "updateType": "minor"
     }
   ]
 }

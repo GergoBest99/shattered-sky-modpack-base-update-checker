@@ -1,0 +1,8 @@
+**Updates:**
+
+  - Updated all mods except two
+    - *Note: Sodium and Reese's Sodium Options weren't updated as the new Sodium causes crashes and Reese's Sodium Option's latest version requires the latest Sodium*
+
+**Changes:**
+
+  - Added 7 slideshow images to the title screen
