@@ -1,0 +1,12 @@
+**Updates:**
+
+  - Updated all mods except two
+    - *Note: Sodium and Reese's Sodium Options weren't updated as the new Sodium causes crashes and Reese's Sodium Option's latest version requires the latest Sodium*
+
+**Changes:**
+
+  - Set the maximum recommended memory to 6GB in Memory Settings
+  - Removed 1 picture from the title screen slideshow
+  - Added 12 pictures to the title screen slideshow
+  - Added the slideshow to all menus except two, with the vanilla dark overlay enabled
+    - *Note: The two menus are the Mod List menu and the LambDynamicLights menu, as both menus break if FancyMenu customization gets enabled on them*
