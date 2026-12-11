@@ -1,0 +1,25 @@
+**Updates:**
+
+  - Updated all mods
+
+**Changes:**
+
+  - Disabled Recipe Essentials' cacheRecipes
+    - *Note: This needs to be disabled to make it compatible with FastSuite*
+
+**Additions:**
+
+  - Added Better Biome Blend
+    - *Note: To replace the fork that was used before this got updated*
+  - Added Fast Noise
+
+**Removals:**
+
+  - Removed Saturn
+    - *Note: It is apparently redundant alongside ModernFix and FerriteCore*
+  - Removed Better Biome Reblend
+    - *Note: Replaced with the original*
+  - Removed Server Performance - Smooth Chunk Save
+    - *Note: Completely disables auto-save above 50ms MSPT, and C2ME already has a similar feature*
+  - Removed AI Improvements: Performance Tuning
+    - *Note: Basically does nothing to improve performance, unless features get enabled that sacrifice vanilla behavior*
