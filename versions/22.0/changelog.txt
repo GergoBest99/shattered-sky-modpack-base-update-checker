@@ -1,0 +1,14 @@
+**Updated:**
+
+  - Updated all mods
+
+**Additions:**
+
+  - Added Crash Assisant
+
+**Removals:**
+
+  - Removed Nolijium
+    - *Note: It was made for Embeddium, not Sodium, also, it didn't work at all*
+  - Removed Naturally Charged Creepers
+  - Removed Cave Spider Spawn
