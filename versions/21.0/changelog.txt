@@ -1,0 +1,13 @@
+**Updates:**
+
+  - Updated all mods
+
+**Changes:**
+
+  - Enabled the slideshow on more screens that were missing it
+    - *Note: I still have one in mind that is missing it, which is when the game prompts you to make a backup before loading a world (since I don't have access to that screen I can't turn it on for it)*
+
+**Removals:**
+
+  - Removed Spice of Life: Carrot Edition
+    - *Note: It kind of adds content, which goes against what the Modpack Base is for, so it got moved to the actual modpack*
