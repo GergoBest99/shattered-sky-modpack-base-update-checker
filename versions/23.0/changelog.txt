@@ -1,0 +1,30 @@
+Up**dates:**
+
+  - Updated all mods
+
+**Changes:**
+
+  - Disabled enableBetterRecipebookSorting and recipebookShowAll in Recipe Essentials due to the addition of Not Enough Recipe Books [NERB]
+  - Enabled the slideshow in Sodium Video Settings and also Distant Horizons' settings menu
+
+**Additions:**
+
+  - Added Inventory Profiles Next
+  - Added Sound Physics Remastered
+  - Added Not Enough Recipe Book (NERB)
+  - Added FastQuit-Forge
+
+**Removals:**
+
+  - Removed Flerovium
+    - *Note: It was the cause of the new Sodium version crashing upon opening up the inventory*
+  - Removed McQoy
+    - *Note: Unused by anything*
+  - Removed ItemLocks
+    - *Note: Replaced by Inventory Profiles Next*
+  - Removed Stack Refill
+    - *Note: Replaced by Inventory Profiles Next*
+  - Removed Sound Physics Perfected
+    - *Note: Sound Physics Remastered is a better, and more stable mod*
+  - Removed Reese's Sodium Options
+    - *Note: The new Chloride update makes it incompatible with it as it implements its own custom Sodium GUI (with a very similar style to Reese's)*
