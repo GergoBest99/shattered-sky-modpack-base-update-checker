@@ -1,15 +1,15 @@
-Updates:**
+**Updates:**
 
 	- Updated all mods
 
-Changes:**
+**Changes:**
 
   - Enabled Improved Editing in Improved Sign Editing
   - Disabled Enable Profiles Switching Gui in Inventory Profiles Next
   - Set Leaves Culling to Depth and the amount to 2 in MoreCulling
   - Enabled Shows Item Durability in Tooltip Overhaul
 
-Additions:**
+**Additions:**
 
   - Added Default Options
   - Added LootJS: KubeJS Addon
@@ -17,7 +17,7 @@ Additions:**
   - Added EMI Enchanting
   - Added Shulker Box Tooltip
 
-Removals:**
+**Removals:**
 
   - Removed No Chat Reports
     - *Note: It was taken down by Mojang, therefore removed from CurseForge*
