@@ -185,6 +185,11 @@
       "id": "24.1",
       "releasedAt": 1797855900000,
       "updateType": "minor"
+    },
+    {
+      "id": "24.2",
+      "releasedAt": 1797873960000,
+      "updateType": "minor"
     }
   ]
 }
