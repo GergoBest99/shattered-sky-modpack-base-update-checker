@@ -1,0 +1,9 @@
+**Updates:**
+
+  - Updated all mods
+
+**Changes:**
+
+  - Changed the modpack description in Modpack Update Checker
+  - Disabled particleProperties in Iris & Oculus Additions
+    - *Note: THIS IS A TEMPORARY FIX UNTIL IRIS & OCULUS ADDITIONS FIXES THE ISSUE (the game crashes in the nether, caused by a Visuality: Reforged particle)*
